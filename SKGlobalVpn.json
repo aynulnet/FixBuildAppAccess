@@ -1,0 +1,11 @@
+{
+    "Message": "This app blocked by developer! Contact: Fixbuild!",
+    "app.fixbuild.vpncore.skglobalvpn": {
+        "isDestroy": false,
+        "isCheck": true,
+        "cBlockApi": "6JWM11KnI2RQvzdZFVYXpqocAcRrxiw9IGZOUi7L4FqmeMObDZ01x8+dJx4CEHU4",
+        "cBlockGet": "az90ZEPdOgSRZq+aGTJ2Yj/57GrdqOk83WbAdJSglSFDfiH1uakcZoObxneLJG+6kKsCKbasCF3/RinT",
+        "cBlockPost": "94dphuooyMl/UEtNenMS/7U61euxhxvuZhQGeEjrm8jctiXSjCT81w==",
+        "cBlockNotice": "peBX9VdqT1NO/aFfqfGfQHkGnyD+2seZqgfDh6d/UfknctC5Whw2gMg7bdNM5WupeJtivZ8AGOkC7mKfZqr1pYoFa9KOUjTZeHJS+ZWclBio3renDg6FBL42EOyiIeQo"
+    }
+}
